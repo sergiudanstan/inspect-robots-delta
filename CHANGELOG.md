@@ -6,6 +6,12 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-24
+
+### Documentation
+- Clarify simulation-only boundaries, local testing, and optional paid-provider benchmarks.
+- Document the evaluation architecture; local tests passed with inspect-robots 1.1.0.
+
 ## [0.1.0] - 2026-11-25
 
 First tagged release. A simulated 3-RRR rotary delta robot (Clavel type) with a suction cup,
@@ -19,5 +25,7 @@ packaged as an inspect-robots plugin: two embodiments (`delta_sim` with Cartesia
   a CycloneDX SBOM; Dependabot for actions and pip.
 - `SECURITY.md`, `CONTRIBUTING.md` and this changelog.
 
-[Unreleased]: https://github.com/sergiudanstan/inspect-robots-delta/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/sergiudanstan/inspect-robots-delta/compare/v0.1.1...HEAD
 [0.1.0]: https://github.com/sergiudanstan/inspect-robots-delta/releases/tag/v0.1.0
+
+[0.1.1]: https://github.com/sergiudanstan/inspect-robots-delta/releases/tag/v0.1.1
